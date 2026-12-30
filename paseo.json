@@ -1,0 +1,12 @@
+{
+  "worktree": {
+    "setup": "COMPOSER_IGNORE_PLATFORM_REQ=php bash ~/.paseo/scripts/laravel-worktree setup",
+    "teardown": "bash ~/.paseo/scripts/laravel-worktree teardown"
+  },
+  "scripts": {
+    "web": {
+      "type": "service",
+      "command": "APP_URL=\"$PASEO_URL\" php artisan serve --host=\"$HOST\" --port=\"$PASEO_PORT\" --no-reload"
+    }
+  }
+}
