@@ -6,7 +6,7 @@
   "scripts": {
     "web": {
       "type": "service",
-      "command": "APP_URL=\"$PASEO_URL\" php artisan serve --host=\"$HOST\" --port=\"$PASEO_PORT\" --no-reload"
+      "command": "cd public && APP_URL=\"$PASEO_URL\" php -d display_errors=0 -S \"$HOST:$PASEO_PORT\" ../vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php"
     }
   }
 }
